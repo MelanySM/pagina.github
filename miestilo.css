@@ -1,0 +1,64 @@
+    header{ /* establece estilo a la cabecera */
+        background-color: rgb(255, 255, 255); /* color de fondo de la cabecera */
+        padding: 1%; /* espacio interno */
+        text-align: center; /* alineacion del texto */
+        border-top: 10px solid rgba(255, 87, 129, 0.637); /* color y ancho del borde superior */
+        border-bottom: 10px solid rgb(255, 87, 129, 0.637); /* color y ancho del borde inferior */
+        color: rgb(0, 0, 0); /* color del texto */
+    }
+    
+    .imagen-inline{ /* establece estilo a la imagen */
+        width: 100px; /* ancho de la imagen */
+        height: auto; /* alto de la imagen que se adapta a lo ancho */
+        float: right; /* ubicacion de la imagen */
+        display: inline; /* se muestra en la misma linea de texto */
+        margin-right: 10px; /* margenes dentro de la cabecera */
+        margin-top: 5px; /* marden dentro de la cabecera*/
+    }
+/*Estilo para la barra de navegacion */
+.navbar ul{ 
+    background-color: rgb(255, 255, 255);
+    list-style: none;
+    display: flex;
+    justify-content: flex-start;
+    padding: 0;
+    margin: 0;
+}
+
+.btn-nav{
+    background-color: rgba(255, 163, 186, 0.705);
+    color: rgb(0, 0, 0);
+    border: 1px solid rgb(252, 98, 136, 0.705);
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer
+}
+/*Estilo para cuando se pasa el cursor sobre los botones */
+.btn-nav.hover{
+    background-color: rgb(255, 245, 245); /*cambia el color de fondo */
+}
+.contenedor{
+    display: flex;
+    width: 97vw;
+}
+.articulo{
+    background-color: rgba(255, 161, 184, 0.842);
+    flex: 3;
+    padding: 20px;
+}
+.pie{
+    background-color: rgba(255, 200, 214, 0.842);
+}
+
+.propagranda{
+    background-color: rgba(143, 143, 143, 0.842);
+    flex: 1;
+    padding: 20px;
+}
+
+doby{margin:0}
+
+.c_1{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
